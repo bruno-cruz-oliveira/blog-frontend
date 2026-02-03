@@ -10,6 +10,10 @@
 !.yarn/releases
 !.yarn/versions
 
+
+db.sqlite3
+uploads/
+
 # testing
 /coverage
 
@@ -32,6 +36,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local-EXAMPLE
 
 # vercel
 .vercel
